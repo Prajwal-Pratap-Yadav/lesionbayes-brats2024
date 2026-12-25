@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the project and the associated manuscript when it becomes available."
+type: software
+title: "LesionBayes: lesion-level decision layers for brain tumour segmentation"
+authors:
+  - family-names: Yadav
+    given-names: "P. P."
+  - family-names: Pramanick
+    given-names: "E."
+  - family-names: Swetapadma
+    given-names: "A."
+license: MIT
+repository-code: "https://github.com/Prajwal-Pratap-Yadav/lesionbayes-brats2024"
