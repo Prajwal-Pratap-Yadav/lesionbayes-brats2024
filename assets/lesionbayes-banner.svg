@@ -1,45 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" role="img" aria-labelledby="title desc">
-  <title id="title">LesionBayes</title>
-  <desc id="desc">Abstract medical-imaging and Bayesian decision network motif.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101a35"/>
-      <stop offset="1" stop-color="#183f58"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#54e0c1"/>
-      <stop offset="1" stop-color="#77b9ff"/>
-    </linearGradient>
-    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <rect width="1440" height="360" rx="28" fill="url(#bg)"/>
-  <circle cx="1230" cy="70" r="170" fill="#49cbb2" opacity=".08"/>
-  <circle cx="1325" cy="315" r="210" fill="#70aaff" opacity=".08"/>
-  <g stroke="#8ed9da" stroke-opacity=".42" stroke-width="2" fill="none">
-    <path d="M920 110 L1060 78 L1180 142 L1320 90"/>
-    <path d="M920 110 L1030 220 L1180 142 L1300 270"/>
-    <path d="M1060 78 L1130 285 L1300 270 L1320 90"/>
-    <path d="M1030 220 L1130 285 L1180 142"/>
-    <path d="M1180 142 L1375 180"/>
-  </g>
-  <g filter="url(#glow)">
-    <circle cx="920" cy="110" r="9" fill="#55e0c1"/>
-    <circle cx="1060" cy="78" r="7" fill="#79baff"/>
-    <circle cx="1180" cy="142" r="13" fill="#55e0c1"/>
-    <circle cx="1320" cy="90" r="8" fill="#79baff"/>
-    <circle cx="1030" cy="220" r="8" fill="#79baff"/>
-    <circle cx="1130" cy="285" r="7" fill="#55e0c1"/>
-    <circle cx="1300" cy="270" r="10" fill="#79baff"/>
-    <circle cx="1375" cy="180" r="6" fill="#55e0c1"/>
-  </g>
-  <g transform="translate(92 76)">
-    <rect x="0" y="0" width="10" height="190" rx="5" fill="url(#accent)"/>
-    <text x="42" y="74" fill="#f3f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="68" font-weight="750" letter-spacing="-2">LesionBayes</text>
-    <text x="46" y="126" fill="#c8d9eb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" font-weight="500">Exact Bayes decision layers</text>
-    <text x="46" y="164" fill="#c8d9eb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" font-weight="500">for lesion-wise brain tumour segmentation</text>
-    <text x="46" y="211" fill="#67dfc5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" letter-spacing="3">BRATS 2024  ·  GLIOMA  ·  BRAIN METASTASES</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+<title id="title">LesionBayes — exact Bayesian lesion-level decisions</title>
+<desc id="desc">A dark scientific banner showing an abstract brain MRI contour connected to a Bayesian decision network.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091426"/><stop offset=".55" stop-color="#102b43"/><stop offset="1" stop-color="#183d54"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#50e1c1"/><stop offset="1" stop-color="#7aaeff"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#49dfc0" stop-opacity=".25"/><stop offset="1" stop-color="#49dfc0" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#b9d8ee" stroke-opacity=".055"/></pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="1600" height="440" rx="30" fill="url(#bg)"/>
+<rect width="1600" height="440" rx="30" fill="url(#grid)"/>
+<ellipse cx="1310" cy="210" rx="360" ry="300" fill="url(#glow)"/>
+<g opacity=".8" fill="none" stroke="#83c9d8" stroke-width="2">
+ <path d="M1030 92L1150 60L1270 118L1400 76L1510 145"/>
+ <path d="M1030 92L1110 220L1270 118L1370 260L1510 145"/>
+ <path d="M1110 220L1190 350L1370 260L1460 355"/>
+ <path d="M1270 118L1305 325L1460 355L1510 145"/>
+ <path d="M1190 350L1305 325"/>
+</g>
+<g fill="#58e1c1">
+ <circle cx="1030" cy="92" r="7"/><circle cx="1270" cy="118" r="10"/><circle cx="1370" cy="260" r="8"/><circle cx="1460" cy="355" r="6"/>
+</g>
+<g fill="#80b7ff"><circle cx="1150" cy="60" r="6"/><circle cx="1400" cy="76" r="7"/><circle cx="1510" cy="145" r="8"/><circle cx="1110" cy="220" r="7"/><circle cx="1190" cy="350" r="6"/><circle cx="1305" cy="325" r="7"/></g>
+<!-- Abstract axial MRI contour -->
+<g transform="translate(1220 212)">
+ <ellipse rx="132" ry="155" fill="#0b1929" stroke="#8acbd2" stroke-opacity=".65" stroke-width="2"/>
+ <ellipse rx="112" ry="135" fill="#d5e5f0" fill-opacity=".06" stroke="#d5e5f0" stroke-opacity=".24" stroke-width="1.5"/>
+ <path d="M-8 -117C-60 -132 -100 -85 -94 -27C-91 9 -70 26 -77 65C-82 105 -44 129 -10 107C-2 82 -19 64 -9 38C-2 20 2 -2 -4 -22C-10 -50 9 -79 -8 -117Z" fill="#9db5c7" fill-opacity=".10" stroke="#b6cad8" stroke-opacity=".58" stroke-width="2"/>
+ <path d="M8 -117C60 -132 100 -85 94 -27C91 9 70 26 77 65C82 105 44 129 10 107C2 82 19 64 9 38C2 20 -2 -2 4 -22C10 -50 -9 -79 8 -117Z" fill="#9db5c7" fill-opacity=".10" stroke="#b6cad8" stroke-opacity=".58" stroke-width="2"/>
+ <path d="M42 -42C59 -58 81 -44 78 -22C76 -8 62 3 49 1C34 -1 30 -27 42 -42Z" fill="#53e1c0" fill-opacity=".65" stroke="#8effe7" stroke-width="2"/>
+ <path d="M-66 44C-52 22 -24 29 -20 49C-17 67 -37 81 -54 71C-68 64 -74 56 -66 44Z" fill="#79aaff" fill-opacity=".45" stroke="#a9c9ff" stroke-width="2"/>
+ <circle cx="57" cy="-20" r="34" fill="none" stroke="#55e1c0" stroke-opacity=".45" stroke-width="2" stroke-dasharray="5 7"/>
+ <circle cx="-44" cy="52" r="25" fill="none" stroke="#80b6ff" stroke-opacity=".42" stroke-width="2" stroke-dasharray="4 7"/>
+</g>
+<g transform="translate(104 93)">
+ <rect width="9" height="250" rx="4.5" fill="url(#line)"/>
+ <text x="42" y="82" fill="#f4f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="78" font-weight="750" letter-spacing="-3">LesionBayes</text>
+ <text x="47" y="143" fill="#d2e2ef" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="29" font-weight="500">Exact Bayes decision layers</text>
+ <text x="47" y="184" fill="#d2e2ef" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="29" font-weight="500">for lesion-wise brain tumour segmentation</text>
+ <rect x="47" y="218" width="440" height="43" rx="21.5" fill="#ffffff" fill-opacity=".075" stroke="#8fcbd7" stroke-opacity=".45"/>
+ <text x="68" y="246" fill="#76e5d0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.5">BRATS 2024  ·  GLIOMA  ·  METASTASES</text>
+</g>
+<text x="1490" y="405" text-anchor="end" fill="#b7d1e1" fill-opacity=".75" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="2">RESEARCH RELEASE</text>
 </svg>
