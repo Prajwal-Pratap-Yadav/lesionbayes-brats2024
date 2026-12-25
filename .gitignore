@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LesionBayes: private source data and heavyweight training artifacts
+data/
+datasets/
+cache/
+checkpoints/
+weights/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.nii
+*.nii.gz
+
+# Local regeneration outputs
+paper/check/
