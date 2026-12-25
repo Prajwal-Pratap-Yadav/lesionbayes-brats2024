@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
-<title id="title">Confirmatory Bayes minus MAP results</title><desc id="desc">Forest plot of lesion-wise Dice differences and 95 percent confidence intervals in five confirmatory studies. Four studies have confidence intervals above zero; Study 1 does not.</desc>
-<rect width="1200" height="560" rx="24" fill="#f8fafc"/>
-<text x="64" y="66" fill="#102338" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="750">Confirmatory results · Bayes − MAP</text>
-<text x="64" y="98" fill="#587087" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Patient-level lesion-wise Dice difference · point estimate and 95% bootstrap CI</text>
-<rect x="66" y="130" width="1068" height="350" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+<title id="title">Confirmatory Bayes minus MAP results</title>
+<desc id="desc">Forest plot of patient-level lesion-wise Dice differences and 95 percent bootstrap confidence intervals in five confirmatory studies. Study 1 has p equals 0.055; Studies 2 through 5 have p-values below 0.05.</desc>
+<rect width="1200" height="560" rx="24" fill="#f7fafc"/>
+<text x="64" y="62" fill="#102338" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="750">Confirmatory results · Bayes − MAP</text>
+<text x="64" y="94" fill="#587087" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Patient-level lesion-wise Dice difference · point estimate and 95% bootstrap CI</text>
 <g font-family="Inter,Segoe UI,Arial,sans-serif">
- <g stroke="#e7edf3" stroke-width="1"><path d="M420 160V448"/><path d="M562.5 160V448"/><path d="M705 160V448"/><path d="M847.5 160V448"/><path d="M990 160V448"/></g>
- <path d="M455.6 150V448" stroke="#52677a" stroke-width="2" stroke-dasharray="6 6"/>
- <text x="90" y="191" fill="#172b3f" font-size="19" font-weight="700">Study 1 · T</text><text x="90" y="215" fill="#657b8f" font-size="15">92 patients · MEAN6</text>
- <text x="90" y="255" fill="#172b3f" font-size="19" font-weight="700">Study 2 · A</text><text x="90" y="279" fill="#657b8f" font-size="15">111 patients · MEAN6</text>
- <text x="90" y="319" fill="#172b3f" font-size="19" font-weight="700">Study 3 · R</text><text x="90" y="343" fill="#657b8f" font-size="15">40 patients · MEAN5</text>
- <text x="90" y="383" fill="#172b3f" font-size="19" font-weight="700">Study 4 · M</text><text x="90" y="407" fill="#657b8f" font-size="15">83 patients · MEAN6</text>
- <text x="90" y="447" fill="#172b3f" font-size="19" font-weight="700">Study 5 · U + O</text><text x="90" y="471" fill="#657b8f" font-size="15">551 patients · MEAN3</text>
- <g stroke="#138b83" stroke-width="5" stroke-linecap="round" fill="#138b83">
-  <path d="M456.9 190H593.8"/><circle cx="523.8" cy="190" r="8"/>
-  <path d="M496.1 254H886.8"/><circle cx="675.8" cy="254" r="8"/>
-  <path d="M559.9 318H944.6"/><circle cx="793.6" cy="318" r="8"/>
-  <path d="M484.1 382H644.9"/><circle cx="527.3" cy="382" r="8"/>
-  <path d="M512.6 446H655.4"/><circle cx="526.3" cy="446" r="8"/>
+ <rect x="66" y="125" width="1068" height="365" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+ <g stroke="#e7edf3" stroke-width="1"><path d="M420 154V464"/><path d="M493.3 154V464"/><path d="M640 154V464"/><path d="M786.7 154V464"/><path d="M933.3 154V464"/><path d="M1080 154V464"/></g>
+ <path d="M493.3 146V464" stroke="#52677a" stroke-width="2" stroke-dasharray="6 6"/>
+ <text x="90" y="190" fill="#172b3f" font-size="19" font-weight="700">Study 1 · T</text><text x="90" y="214" fill="#657b8f" font-size="15">92 patients · MEAN6 · p = 0.055</text>
+ <text x="90" y="254" fill="#172b3f" font-size="19" font-weight="700">Study 2 · A</text><text x="90" y="278" fill="#657b8f" font-size="15">111 patients · MEAN6 · p &lt; 0.001</text>
+ <text x="90" y="318" fill="#172b3f" font-size="19" font-weight="700">Study 3 · R</text><text x="90" y="342" fill="#657b8f" font-size="15">40 patients · MEAN5 · p &lt; 0.001</text>
+ <text x="90" y="382" fill="#172b3f" font-size="19" font-weight="700">Study 4 · M</text><text x="90" y="406" fill="#657b8f" font-size="15">83 patients · MEAN6 · p = 0.014</text>
+ <text x="90" y="446" fill="#172b3f" font-size="19" font-weight="700">Study 5 · U + O</text><text x="90" y="470" fill="#657b8f" font-size="15">551 patients · MEAN3 · p = 0.008</text>
+ <g stroke="#138b83" stroke-width="5" stroke-linecap="round" fill="none">
+  <path d="M496.3 188H651.7"/><path d="M567.7 252H775.5"/><path d="M687.7 316H987.3"/><path d="M506.8 380H668.8"/><path d="M522.7 444H662.4"/>
+ </g>
+ <g stroke="#ffffff" stroke-width="2.5" fill="#138b83">
+  <circle cx="571.1" cy="188" r="8"/><circle cx="668.4" cy="252" r="8"/><circle cx="828.8" cy="316" r="8"/><circle cx="581.9" cy="380" r="8"/><circle cx="583.2" cy="444" r="8"/>
  </g>
  <g font-size="14" fill="#587087" text-anchor="middle">
-  <text x="420" y="510">−0.005</text><text x="562.5" y="510">0.005</text><text x="705" y="510">0.015</text><text x="847.5" y="510">0.025</text><text x="990" y="510">0.035</text>
+  <text x="420" y="515">−0.005</text><text x="493.3" y="515">0</text><text x="640" y="515">0.010</text><text x="786.7" y="515">0.020</text><text x="933.3" y="515">0.030</text><text x="1080" y="515">0.040</text>
  </g>
- <text x="705" y="542" text-anchor="middle" fill="#334a5f" font-size="16" font-weight="600">Difference in lesion-wise Dice (Bayes − MAP)</text>
- <rect x="835" y="145" width="270" height="54" rx="12" fill="#eef8f5" stroke="#cbe9df"/>
- <text x="970" y="167" text-anchor="middle" fill="#176b63" font-size="14" font-weight="700">4 of 5 statistically significant</text>
- <text x="970" y="186" text-anchor="middle" fill="#587b75" font-size="12">Study 1: p = 0.055</text>
+ <text x="750" y="545" text-anchor="middle" fill="#334a5f" font-size="16" font-weight="600">Difference in lesion-wise Dice (Bayes − MAP)</text>
+ <rect x="866" y="136" width="235" height="44" rx="11" fill="#eef8f5" stroke="#cbe9df"/>
+ <text x="983.5" y="154" text-anchor="middle" fill="#176b63" font-size="13" font-weight="700">4 of 5 p-values &lt; 0.05</text>
+ <text x="983.5" y="170" text-anchor="middle" fill="#587b75" font-size="11">Study 1 did not reach significance</text>
 </g>
 </svg>
