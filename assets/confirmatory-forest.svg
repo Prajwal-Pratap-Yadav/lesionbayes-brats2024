@@ -14,10 +14,10 @@
  <text x="90" y="382" fill="#172b3f" font-size="19" font-weight="700">Study 4 · M</text><text x="90" y="406" fill="#657b8f" font-size="15">83 patients · MEAN6 · p = 0.014</text>
  <text x="90" y="446" fill="#172b3f" font-size="19" font-weight="700">Study 5 · U + O</text><text x="90" y="470" fill="#657b8f" font-size="15">551 patients · MEAN3 · p = 0.008</text>
  <g stroke="#138b83" stroke-width="5" stroke-linecap="round" fill="none">
-  <path d="M496.3 188H651.7"/><path d="M567.7 252H775.5"/><path d="M687.7 316H987.3"/><path d="M506.8 380H668.8"/><path d="M522.7 444H662.4"/>
+  <path d="M496.3 188H651.7"/><path d="M587.2 252H795.5"/><path d="M707.5 316H1006.7"/><path d="M506.5 380H678.1"/><path d="M522.7 444H672.3"/>
  </g>
  <g stroke="#ffffff" stroke-width="2.5" fill="#138b83">
-  <circle cx="571.1" cy="188" r="8"/><circle cx="668.4" cy="252" r="8"/><circle cx="828.8" cy="316" r="8"/><circle cx="581.9" cy="380" r="8"/><circle cx="583.2" cy="444" r="8"/>
+  <circle cx="571.1" cy="188" r="8"/><circle cx="688.4" cy="252" r="8"/><circle cx="848.3" cy="316" r="8"/><circle cx="591.6" cy="380" r="8"/><circle cx="593.1" cy="444" r="8"/>
  </g>
  <g font-size="14" fill="#587087" text-anchor="middle">
   <text x="420" y="515">−0.005</text><text x="493.3" y="515">0</text><text x="640" y="515">0.010</text><text x="786.7" y="515">0.020</text><text x="933.3" y="515">0.030</text><text x="1080" y="515">0.040</text>
